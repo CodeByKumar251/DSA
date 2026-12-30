@@ -1,16 +1,15 @@
 ==============l001FindSet-> (all question based on find element in tree)=========================================
 1)create TreeNode class
-
 2)size of tree(total node in tree)
 3)height of tree(maximum edge in a path from root to leaf)
-4)maximum of tree(maximum value in tree)
+4)maximum of tree(maximum value in tree) 
 5)minimum of tree(minimum valu in tree)
 6)find element in tree(find an element in tree)
 7.1)find Node to root path(Return List<TreeNode> from node to root) -> buttom to top(void type)
 7.2)find Node to root path(Return List<TreeNode> from node to root) -> top to buttom(return type)
-8)root to   path (GFG practice https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1)
+8)root to  all leaf path (GFG practice https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1)
 9)singleChildParent(return all parent who has single child)
-10)countAllSingleChildParent
+10)countAllSingleChildParent(return total number of parent who has single child)
 **11)All Nodes at Distance K in Binary Tree(leetcode 863)
 **12)Tree(Burn the binary tree starting from the target node - GFG)
 **13)Burning Tree with waters node (design by pepcoding)
@@ -59,4 +58,9 @@
 13)check balance binary tree (leetcode 110 https://leetcode.com/problems/balanced-binary-tree/description/)
 14)largest BST in tree (GFG https://www.geeksforgeeks.org/problems/largest-bst/1)
 
+=====================================l005ViewSet=========================================
+1)LevelOrder traversal(leetcode 101 https://leetcode.com/problems/binary-tree-level-order-traversal/)
+2)left view(GFG https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1)
+3)right view(leetcode https://leetcode.com/problems/binary-tree-right-side-view/description/)
+4)verticle order traversal
 

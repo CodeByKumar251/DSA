@@ -96,7 +96,7 @@ public class l001FindSet {
 
 
 
-    //8 root to leaf path
+    //8 root to all leaf path
     public static ArrayList<ArrayList<Integer>> rootToAllLeafPaths(TreeNode root) {
         // code here
         ArrayList<ArrayList<Integer>> paths=new ArrayList<>();
@@ -394,8 +394,5 @@ public class l001FindSet {
         System.out.println(countAllSingleChildParent(node1));
 
     }
-
-    
-    
 
 }

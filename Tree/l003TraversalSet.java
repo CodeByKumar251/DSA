@@ -480,7 +480,7 @@ public class l003TraversalSet {
         return prev;
     }
 
-    //**11)Predecessor and successor of binary tree
+    //**11)Predecessor and successor of binary search tree
     /*
      In an inorder traversal the number just before of the target is the predecessor and the number just after of  the target is the successor.  */
     // do not take extra space, only recursion space are allowed
